@@ -1,0 +1,12 @@
+diff --git a/frontend/ui/elements/reader_menu_order.lua b/frontend/ui/elements/reader_menu_order.lua
+index 131c3d709..ada866b80 100644
+--- a/frontend/ui/elements/reader_menu_order.lua
++++ b/frontend/ui/elements/reader_menu_order.lua
+@@ -204,6 +204,7 @@ local order = {
+     search = {
+         "search_settings",
+         "----------------------------",
++        "yomu",
+         "dictionary_lookup",
+         "dictionary_lookup_history",
+         "vocabbuilder",
